@@ -1,5 +1,5 @@
 [project]
-name = "xtm-mcp"
+name = "iflow-mcp_filigranhq-xtm-mcp"
 version = "1.0.0"
 description = "MCP server for the entire XTM suite"
 readme = "README.md"
@@ -27,3 +27,6 @@ strict_optional = true
 no_implicit_optional = true
 check_untyped_defs = true
 pretty = true
+
+[project.scripts]
+opencti-graphql-mcp = "opencti_mcp.server:main"
